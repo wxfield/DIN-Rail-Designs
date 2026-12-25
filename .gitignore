@@ -1,0 +1,4 @@
+.DS_Store
+*.sc.bak
+*.sc.lock
+*.tmp

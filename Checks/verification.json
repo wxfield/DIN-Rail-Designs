@@ -1,0 +1,403 @@
+{
+  "version": "v4.9",
+  "native_closed_bodies": 30,
+  "step_matched_bodies": 30,
+  "interference_count": 0,
+  "pairs_unchecked": 0,
+  "drawing_views": 6,
+  "drawing_findings": [],
+  "structure": {
+    "sha256": "98dde3374f55eebb515870082c4584b4c42dd47753dfa8569f24073acc1ea51c",
+    "slicer": "Success.",
+    "parts": {
+      "2": {
+        "name": "LP90-02-Hood-M3",
+        "triangles": 82960,
+        "volume_mm3": 21450.82,
+        "support_layers": []
+      },
+      "1": {
+        "name": "LP90-01-Deck-M3",
+        "triangles": 11530,
+        "volume_mm3": 15799.27,
+        "support_layers": []
+      },
+      "3": {
+        "name": "LP90-03-Tapered-snap",
+        "triangles": 19904,
+        "volume_mm3": 10879.92,
+        "support_layers": []
+      },
+      "14": {
+        "name": "LP90-14-Hook",
+        "triangles": 108,
+        "volume_mm3": 3181.92,
+        "support_layers": []
+      },
+      "15": {
+        "name": "LP90-15-Captive-M3",
+        "triangles": 1088,
+        "volume_mm3": 3652.35,
+        "support_layers": []
+      },
+      "16": {
+        "name": "LP90-16-HookKey",
+        "triangles": 284,
+        "volume_mm3": 534.8,
+        "support_layers": []
+      },
+      "17": {
+        "name": "LP90-17-GuideKey",
+        "triangles": 284,
+        "volume_mm3": 534.8,
+        "support_layers": []
+      },
+      "5": {
+        "name": "LP90-05-Jaw-one-dot",
+        "triangles": 290,
+        "volume_mm3": 1629.82,
+        "support_layers": []
+      }
+    },
+    "header": [
+      "; BambuStudio 02.09.02.65",
+      "; model printing time: 2h 33m 13s; total estimated time: 2h 40m 35s",
+      "; total layer number: 195",
+      "; total filament length [mm] : 21012.75",
+      "; total filament volume [cm^3] : 50541.59",
+      "; total filament weight [g] : 62.67"
+    ],
+    "pause": {
+      "count": 1,
+      "after_layer": 47,
+      "before_layer": 48,
+      "finished_z": 9.4
+    },
+    "nut_centerline_clearance_mm": {
+      "33": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "34": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "35": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "36": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "37": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "38": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "39": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "40": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "41": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "42": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "43": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "44": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "45": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "46": [
+        0.4096,
+        0.4097,
+        0.4096,
+        0.4097
+      ],
+      "47": [
+        0.4099,
+        0.4099,
+        0.4099,
+        0.4099
+      ],
+      "48": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "49": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stop_gap_clearance_mm": {
+      "30": 0.635,
+      "36": 0.635,
+      "40": 0.635,
+      "56": 0.58,
+      "57": 0.58,
+      "58": 0.58,
+      "59": 0.58
+    },
+    "sliced": {
+      "printer_id": "BL-P001",
+      "pause": {
+        "index": "1",
+        "layer": "48",
+        "percent": "72",
+        "remaining_time": "44"
+      },
+      "weight_g": 62.67,
+      "time_seconds": 9635,
+      "gcode_sha256": "de44bdcb521697a8021f9598ac8343245a8d7fa1ac7068dfb802e1006fd5ea75",
+      "package_sha256": "21e24dcbb2142ccedb378e695bcc85d630e6e7e33f7ba7ac9fb841f7a991ed9d"
+    }
+  },
+  "port_plate": {
+    "shoulder_checks": [
+      {
+        "object": "LP90-11A-FrontClips",
+        "side": -1,
+        "layer_heights_mm": [
+          1.08,
+          1.16
+        ],
+        "path_y_mm": [
+          113.055,
+          112.775
+        ],
+        "nominal_overlap_mm": 0.22
+      },
+      {
+        "object": "LP90-11A-FrontClips",
+        "side": 1,
+        "layer_heights_mm": [
+          1.08,
+          1.16
+        ],
+        "path_y_mm": [
+          113.055,
+          112.775
+        ],
+        "nominal_overlap_mm": 0.22
+      },
+      {
+        "object": "LP90-12A-RearClips",
+        "side": -1,
+        "layer_heights_mm": [
+          1.08,
+          1.16
+        ],
+        "path_y_mm": [
+          155.055,
+          154.775
+        ],
+        "nominal_overlap_mm": 0.22
+      },
+      {
+        "object": "LP90-12A-RearClips",
+        "side": 1,
+        "layer_heights_mm": [
+          1.08,
+          1.16
+        ],
+        "path_y_mm": [
+          155.055,
+          154.775
+        ],
+        "nominal_overlap_mm": 0.22
+      }
+    ],
+    "parts": 6,
+    "seconds": 5369,
+    "weight_g": 12.9,
+    "support": false,
+    "pause_count": 0,
+    "gcode_hash": "882097626eee07119da507484a519d703b7afc8e869d7329810b9c6d166b478e",
+    "job_hash": "911491d3e1466691bc56f28a9e8891c794ed752d75727edf4ea8aa5a2ae3b395",
+    "project_hash": "256e1df87a2e6ef576b135acdca8ddff1eee6ce351a91b6907d3af48320c1ed3"
+  },
+  "stakes": {
+    "Front": [
+      {
+        "center_uv_mm": [
+          -25.2,
+          32.15
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 1.91
+      },
+      {
+        "center_uv_mm": [
+          26.1,
+          11.85
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 1.39
+      }
+    ],
+    "Rear": [
+      {
+        "center_uv_mm": [
+          -26.0,
+          19.9
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 2.86
+      },
+      {
+        "center_uv_mm": [
+          24.5,
+          19.2
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 2.2
+      }
+    ],
+    "Inset": [
+      {
+        "center_uv_mm": [
+          -31.8,
+          30.15
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 6.9
+      },
+      {
+        "center_uv_mm": [
+          31.4,
+          21.0
+        ],
+        "excess_mm": 0.48,
+        "head_envelope_mm": [
+          3.4,
+          0.35
+        ],
+        "min_board_clearance_bound_mm": 0.86
+      }
+    ]
+  },
+  "port_geometry": {
+    "IR_bounds_y_z_mm": [
+      9.62,
+      16.03,
+      14.3,
+      22.77
+    ],
+    "samples_through_both_pieces": 6,
+    "upper_extension_mm": 2,
+    "unchanged_outer_face_ops": [
+      "FrontFace",
+      "InsetFace"
+    ],
+    "beam_comparison": {
+      "Front": {
+        "relative_stiffness": 3.7,
+        "relative_elastic_energy": 6.406,
+        "max_nominal_strain_pct": 0.943,
+        "nominal_tip_travel": 0.855,
+        "nominal_tip_gap": 0.465,
+        "minimum_tip_gap_at_0.20_offset": 0.122,
+        "tilt_excluded": true,
+        "lower_seated_play_mm": 0.1,
+        "upper_seated_play_mm": 0.13,
+        "lower_previous_play_mm": 0.167,
+        "upper_previous_play_mm": 0.167
+      },
+      "Rear": {
+        "relative_stiffness": 3.7,
+        "relative_elastic_energy": 6.406,
+        "max_nominal_strain_pct": 0.943,
+        "nominal_tip_travel": 0.855,
+        "nominal_tip_gap": 0.465,
+        "minimum_tip_gap_at_0.20_offset": 0.122,
+        "tilt_excluded": true,
+        "lower_seated_play_mm": 0.1,
+        "upper_seated_play_mm": 0.13,
+        "lower_previous_play_mm": 0.167,
+        "upper_previous_play_mm": 0.167
+      },
+      "Inset": {
+        "relative_stiffness": 2.588,
+        "relative_elastic_energy": 4.48,
+        "max_nominal_strain_pct": 0.811,
+        "nominal_tip_travel": 0.831,
+        "nominal_tip_gap": 0.489,
+        "minimum_tip_gap_at_0.20_offset": 0.157,
+        "tilt_excluded": true,
+        "lower_seated_play_mm": 0.1,
+        "upper_seated_play_mm": 0.13,
+        "lower_previous_play_mm": 0.148,
+        "upper_previous_play_mm": 0.148
+      }
+    }
+  },
+  "limitations": "CAD and toolpath checks only. Hand-fit reports apply to the one-dot jaw, hood nut process, window coupon and revised front and side covers. Check rear IR clearance on the actual board."
+}
