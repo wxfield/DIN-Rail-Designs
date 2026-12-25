@@ -27,8 +27,5 @@ The kit includes two sliced jobs, the five-page assembly guide and six DXF sheet
 
 The CAD files include simplified fastener envelopes. The board appears in the assembly illustrations as a placement reference. The printable geometry is in Print/STL.
 
-## Build status
-
-v4.9 combines the R4.6 one-dot jaw, M3 hood and tapered window clips with the R4.8 split covers. It keeps the successful front and side fit, adds the taller rear IR opening to the release and replaces the original supported covers in the print plan. The revised rear and a complete run of these two jobs still need physical confirmation.
 
 [Verification data](Checks/verification.json) · [SHA-256 file manifest](SHA256SUMS)
